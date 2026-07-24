@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DrBiscuit | Ultimate Minecraft PvP Grandmaster & Systems Architect</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <style>
+        /* =========================================================
+           ADVANCED 8-THEME ENGINE (100% EYE COMFORT & ZERO BUG)
+           ========================================================= */
+        
+        /* 1. CYBER DARK MODE */
+        [data-theme="dark"] {
+            --bg-base: #020408;
+            --bg-card: rgba(8, 14, 26, 0.82);
+            --bg-card-hover: rgba(14, 24, 42, 0.95);
+            --bg-glass: rgba(4, 8, 15, 0.90);
+            --border-glass: rgba(56, 189, 248, 0.15);
+            --border-hover: rgba(56, 189, 248, 0.45);
+            --accent-primary: #0070f3;
+            --accent-glow: #38bdf8;
+            --accent-neon: #00f2fe;
+            --emerald: #10b981;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #06152e 0%, #020408 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #94a3b8 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #38bdf8 50%, #00f2fe 100%);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --shadow-color: rgba(0, 112, 243, 0.25);
+        }
+
+        /* 2. AURORA BOREALIS MODE */
+        [data-theme="aurora"] {
+            --bg-base: #0a0518;
+            --bg-card: rgba(20, 10, 40, 0.82);
+            --bg-card-hover: rgba(35, 18, 65, 0.95);
+            --bg-glass: rgba(12, 6, 25, 0.90);
+            --border-glass: rgba(192, 132, 252, 0.2);
+            --border-hover: rgba(236, 72, 153, 0.5);
+            --accent-primary: #8b5cf6;
+            --accent-glow: #c084fc;
+            --accent-neon: #f472b6;
+            --emerald: #34d399;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #2e1065 0%, #0a0518 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #d8b4fe 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #c084fc 50%, #f472b6 100%);
+            --text-main: #faf5ff;
+            --text-muted: #d8b4fe;
+            --shadow-color: rgba(168, 85, 247, 0.3);
+        }
+
+        /* 3. GREEN FOREST MODE */
+        [data-theme="forest"] {
+            --bg-base: #020d08;
+            --bg-card: rgba(6, 24, 15, 0.82);
+            --bg-card-hover: rgba(12, 40, 25, 0.95);
+            --bg-glass: rgba(3, 15, 9, 0.90);
+            --border-glass: rgba(52, 211, 153, 0.2);
+            --border-hover: rgba(16, 185, 129, 0.5);
+            --accent-primary: #059669;
+            --accent-glow: #34d399;
+            --accent-neon: #a7f3d0;
+            --emerald: #10b981;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #064e3b 0%, #020d08 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #a7f3d0 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #34d399 50%, #6ee7b7 100%);
+            --text-main: #ecfdf5;
+            --text-muted: #a7f3d0;
+            --shadow-color: rgba(16, 185, 129, 0.3);
+        }
+
+        /* 4. PITCH BLACK AMOLED MODE (FIXED READABILITY & CONTRAST) */
+        [data-theme="black"] {
+            --bg-base: #000000;
+            --bg-card: rgba(14, 14, 14, 0.95);
+            --bg-card-hover: rgba(24, 24, 24, 0.98);
+            --bg-glass: rgba(5, 5, 5, 0.95);
+            --border-glass: rgba(255, 255, 255, 0.2);
+            --border-hover: rgba(255, 255, 255, 0.6);
+            --accent-primary: #3b82f6;
+            --accent-glow: #60a5fa;
+            --accent-neon: #ffffff;
+            --emerald: #22c55e;
+            --gradient-bg: none;
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #93c5fd 100%);
+            --text-main: #ffffff;
+            --text-muted: #cbd5e1;
+            --shadow-color: rgba(255, 255, 255, 0.15);
+        }
+
+        /* 5. PURE WHITE CLEAN MODE */
+        [data-theme="white"] {
+            --bg-base: #f8fafc;
+            --bg-card: rgba(255, 255, 255, 0.90);
+            --bg-card-hover: rgba(241, 245, 249, 0.98);
+            --bg-glass: rgba(255, 255, 255, 0.92);
+            --border-glass: rgba(15, 23, 42, 0.15);
+            --border-hover: rgba(0, 112, 243, 0.5);
+            --accent-primary: #0070f3;
+            --accent-glow: #0284c7;
+            --accent-neon: #0f172a;
+            --emerald: #16a34a;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #e0f2fe 0%, #f8fafc 85%);
+            --gradient-heading: linear-gradient(180deg, #0f172a 0%, #334155 100%);
+            --gradient-text: linear-gradient(90deg, #0f172a 0%, #0284c7 100%);
+            --text-main: #0f172a;
+            --text-muted: #334155;
+            --shadow-color: rgba(0, 112, 243, 0.15);
+        }
+
+        /* 6. CRIMSON BLOOD MODE */
+        [data-theme="crimson"] {
+            --bg-base: #0d0202;
+            --bg-card: rgba(24, 8, 8, 0.85);
+            --bg-card-hover: rgba(40, 12, 12, 0.95);
+            --bg-glass: rgba(12, 3, 3, 0.90);
+            --border-glass: rgba(239, 68, 68, 0.2);
+            --border-hover: rgba(239, 68, 68, 0.5);
+            --accent-primary: #dc2626;
+            --accent-glow: #f87171;
+            --accent-neon: #fca5a5;
+            --emerald: #10b981;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #581c1c 0%, #0d0202 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #fca5a5 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #f87171 50%, #ef4444 100%);
+            --text-main: #fef2f2;
+            --text-muted: #fca5a5;
+            --shadow-color: rgba(239, 68, 68, 0.3);
+        }
+
+        /* 7. CYBERPUNK NEON MODE */
+        [data-theme="cyberpunk"] {
+            --bg-base: #0f051d;
+            --bg-card: rgba(25, 10, 45, 0.85);
+            --bg-card-hover: rgba(42, 16, 75, 0.95);
+            --bg-glass: rgba(14, 5, 26, 0.90);
+            --border-glass: rgba(236, 72, 153, 0.25);
+            --border-hover: rgba(236, 72, 153, 0.6);
+            --accent-primary: #db2777;
+            --accent-glow: #f472b6;
+            --accent-neon: #38bdf8;
+            --emerald: #10b981;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #701a75 0%, #0f051d 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #f472b6 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #ec4899 50%, #38bdf8 100%);
+            --text-main: #fdf4ff;
+            --text-muted: #f472b6;
+            --shadow-color: rgba(236, 72, 153, 0.35);
+        }
+
+        /* 8. DEEP OCEAN BLUE MODE */
+        [data-theme="ocean"] {
+            --bg-base: #020913;
+            --bg-card: rgba(8, 20, 38, 0.85);
+            --bg-card-hover: rgba(14, 32, 60, 0.95);
+            --bg-glass: rgba(4, 12, 24, 0.90);
+            --border-glass: rgba(14, 165, 233, 0.2);
+            --border-hover: rgba(14, 165, 233, 0.5);
+            --accent-primary: #0284c7;
+            --accent-glow: #38bdf8;
+            --accent-neon: #7dd3fc;
+            --emerald: #10b981;
+            --gradient-bg: radial-gradient(circle at 50% 0%, #0369a1 0%, #020913 85%);
+            --gradient-heading: linear-gradient(180deg, #ffffff 0%, #7dd3fc 100%);
+            --gradient-text: linear-gradient(90deg, #ffffff 0%, #38bdf8 50%, #0284c7 100%);
+            --text-main: #f0f9ff;
+            --text-muted: #7dd3fc;
+            --shadow-color: rgba(14, 165, 233, 0.3);
+        }
+
+        /* GENERAL RESET & BASE STYLING */
+        :root {
+            --font-main: 'Plus Jakarta Sans', sans-serif;
+            --font-heading: 'Space Grotesk', sans-serif;
+            --font-code: 'JetBrains Mono', monospace;
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image: var(--gradient-bg);
+            background-attachment: fixed;
+            color: var(--text-main);
+            font-family: var(--font-main);
+            overflow-x: hidden;
+            line-height: 1.6;
+            transition: background 0.4s ease, color 0.4s ease;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg-base); }
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-hover);
+            border-radius: 4px;
+        }
+
+        /* AMBIENT MOUSE CURSOR GLOW */
+        #cursor-glow {
+            position: fixed;
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            background: radial-gradient(circle, var(--shadow-color) 0%, transparent 70%);
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            transition: width 0.3s ease, height 0.3s ease;
+        }
+
+        /* NAVIGATION HEADER */
+        header {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1300px;
+            background: var(--bg-glass);
+            backdrop-filter: blur(24px);
+            border: 1px solid var(--border-glass);
+            border-radius: 100px;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), 0 0 20px var(--shadow-color);
+            transition: all 0.3s ease;
+        }
+
+        .brand-logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .nav-logo-img {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-glow);
+            box-shadow: 0 0 12px var(--shadow-color);
+            background-color: var(--bg-base);
+        }
+
+        .logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.45rem;
+            font-weight: 800;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav {
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 22px;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            white-space: nowrap;
+        }
+
+        nav a:hover { color: var(--text-main); }
+
+        /* MULTI-THEME SELECTOR DROPDOWN WITH SCROLL FUNCTIONALITY */
+        .theme-switcher {
+            position: relative;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .theme-btn {
+            background: rgba(150, 150, 150, 0.1);
+            border: 1px solid var(--border-glass);
+            color: var(--text-main);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .theme-btn:hover {
+            border-color: var(--accent-glow);
+            box-shadow: 0 0 15px var(--shadow-color);
+        }
+
+        .theme-menu {
+            position: absolute;
+            top: 48px;
+            right: 0;
+            background: var(--bg-glass);
+            border: 1px solid var(--border-hover);
+            border-radius: 20px;
+            padding: 10px;
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 180px;
+            max-height: 220px; /* Scroll trigger height */
+            overflow-y: auto;  /* Enable vertical scroll */
+            backdrop-filter: blur(25px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            z-index: 1001;
+        }
+
+        /* Custom Scrollbar for Theme Menu */
+        .theme-menu::-webkit-scrollbar {
+            width: 5px;
+        }
+        .theme-menu::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .theme-menu::-webkit-scrollbar-thumb {
+            background: var(--border-hover);
+            border-radius: 10px;
+        }
+
+        .theme-menu.active { display: flex; }
+
+        .theme-opt {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 8px 12px;
+            border-radius: 12px;
+            text-align: left;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .theme-opt:hover {
+            background: var(--accent-primary);
+            color: #ffffff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 150px 20px 80px;
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .avatar-wrapper {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, var(--accent-primary), var(--accent-neon));
+            box-shadow: 0 0 45px var(--shadow-color);
+            margin: 0 auto 24px;
+        }
+
+        .avatar-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background-color: var(--bg-base);
+            display: block;
+        }
+
+        .online-badge {
+            position: absolute;
+            bottom: 10px;
+            right: 12px;
+            background: var(--emerald);
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 4px solid var(--bg-base);
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1.15;
+            font-family: var(--font-heading);
+            margin-bottom: 16px;
+        }
+
+        .hero h1 .bw-text {
+            background: var(--gradient-heading);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero h1 .blue-text {
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .ign-banner {
+            background: var(--bg-card);
+            border: 1px solid var(--border-hover);
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-family: var(--font-code);
+            font-size: 0.95rem;
+            color: var(--accent-neon);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 780px;
+            color: var(--text-muted);
+            font-size: 1.18rem;
+            line-height: 1.7;
+            margin: 0 auto 28px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent-primary);
+            color: #ffffff;
+            padding: 14px 34px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: 0 6px 25px var(--shadow-color);
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px var(--shadow-color);
+        }
+
+        .btn-secondary {
+            background: rgba(150, 150, 150, 0.05);
+            border: 1px solid var(--border-hover);
+            color: var(--text-main);
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-glow);
+            transform: translateY(-3px);
+        }
+
+        /* SECTIONS & TITLES */
+        section {
+            padding: 90px 20px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            background: var(--gradient-heading);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-top: 8px;
+        }
+
+        /* GLASS CARD ENGINE */
+        .glass-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-glass);
+            border-radius: 26px;
+            padding: 32px;
+            transition: all 0.4s var(--ease-out-expo);
+        }
+
+        .glass-card:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--border-hover);
+            transform: translateY(-5px);
+            box-shadow: 0 18px 36px rgba(0, 0, 0, 0.4), 0 0 25px var(--shadow-color);
+        }
+
+        /* STATS GRID */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 28px 20px;
+        }
+
+        .stat-number {
+            font-size: 3.2rem;
+            font-weight: 800;
+            font-family: var(--font-heading);
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+        }
+
+        /* GAMEMODE GRID */
+        .gamemode-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 26px;
+        }
+
+        .gamemode-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .gamemode-icon {
+            font-size: 2rem;
+            color: var(--accent-glow);
+        }
+
+        .mastery-tag {
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: var(--emerald);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            font-family: var(--font-code);
+        }
+
+        .skill-bar-bg {
+            width: 100%;
+            height: 8px;
+            background: rgba(150, 150, 150, 0.15);
+            border-radius: 10px;
+            margin-top: 15px;
+            overflow: hidden;
+        }
+
+        .skill-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-neon));
+            border-radius: 10px;
+        }
+
+        /* INTERACTIVE CPS TESTER */
+        .cps-tester-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-hover);
+            border-radius: 24px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .click-area {
+            background: rgba(150, 150, 150, 0.05);
+            border: 2px dashed var(--accent-glow);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.2s ease;
+        }
+
+        .click-area:active {
+            transform: scale(0.97);
+            background: rgba(150, 150, 150, 0.12);
+        }
+
+        .cps-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .cps-metric {
+            background: rgba(150, 150, 150, 0.05);
+            border: 1px solid var(--border-glass);
+            padding: 16px 20px;
+            border-radius: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cps-metric-val {
+            font-family: var(--font-code);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent-neon);
+        }
+
+        /* ABOUT SECTION */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+        }
+
+        .about-box h3 {
+            font-size: 1.45rem;
+            margin-bottom: 16px;
+            color: var(--accent-glow);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: var(--font-heading);
+        }
+
+        .about-box p { color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; }
+
+        /* SOCIALS & CONTACT GRID */
+        .socials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .social-box {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            text-decoration: none;
+            color: var(--text-main);
+            padding: 24px;
+        }
+
+        .social-box i {
+            font-size: 2.2rem;
+            color: var(--accent-glow);
+        }
+
+        .social-info span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .social-info strong {
+            font-size: 1.05rem;
+            font-family: var(--font-code);
+            color: var(--text-main);
+        }
+
+        /* DISCORD WIDGET */
+        .discord-widget {
+            background: var(--bg-card);
+            border: 1px solid var(--border-hover);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 32px;
+            border-radius: 26px;
+            margin-bottom: 40px;
+        }
+
+        .copy-btn {
+            background: #5865F2;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 20px rgba(88, 101, 242, 0.4);
+        }
+
+        .copy-btn:hover { transform: scale(1.04); }
+
+        /* TOAST NOTIFICATION */
+        #toast {
+            visibility: hidden;
+            min-width: 280px;
+            background: var(--accent-primary);
+            color: #fff;
+            text-align: center;
+            border-radius: 50px;
+            padding: 16px 28px;
+            position: fixed;
+            z-index: 10000;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 10px 30px var(--shadow-color);
+            font-weight: 700;
+            opacity: 0;
+            transition: opacity 0.3s, bottom 0.3s;
+        }
+
+        #toast.show {
+            visibility: visible;
+            opacity: 1;
+            bottom: 45px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            border-top: 1px solid var(--border-glass);
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        footer strong { color: var(--text-main); }
+
+        /* MOBILE RESPONSIVE ENGINE WITH SIDE SCROLL NAV */
+        @media (max-width: 900px) {
+            header {
+                flex-direction: column !important;
+                gap: 10px !important;
+                border-radius: 24px !important;
+                padding: 12px 14px !important;
+                top: 10px !important;
+                width: 95% !important;
+                height: auto !important;
+            }
+            nav {
+                width: 100% !important;
+                overflow-x: auto !important;
+                white-space: nowrap !important;
+                -webkit-overflow-scrolling: touch;
+                padding-bottom: 4px;
+            }
+            nav::-webkit-scrollbar {
+                display: none; /* Smooth look without scrollbar track */
+            }
+            nav ul {
+                flex-wrap: nowrap !important;
+                justify-content: flex-start !important;
+                gap: 16px !important;
+                width: max-content !important;
+                padding: 0 8px !important;
+            }
+            nav a {
+                font-size: 0.85rem !important;
+            }
+            .theme-menu {
+                right: auto !important;
+                left: 0 !important;
+            }
+            .hero {
+                padding-top: 200px !important;
+            }
+            .hero h1 { font-size: 2.5rem !important; }
+            .about-grid, .cps-tester-box { grid-template-columns: 1fr; }
+            .discord-widget { flex-direction: column; text-align: center; gap: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- AMBIENT CURSOR GLOW -->
+    <div id="cursor-glow"></div>
+
+    <!-- NAVBAR WITH 8-COLOR THEME SWITCHER -->
+    <header id="main-header">
+        <a href="#" class="brand-logo-container">
+            <img src="logo.png" alt="DrBiscuit Logo" class="nav-logo-img logo-img-target">
+            <span class="logo-text">DrBiscuit</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#mastery">Gamemodes</a></li>
+                <li><a href="#cps-test">Reflex Test</a></li>
+                <li><a href="#socials">Socials</a></li>
+                
+                <!-- MULTI-THEME SELECTOR DROPDOWN -->
+                <li class="theme-switcher">
+                    <button class="theme-btn" onclick="toggleThemeMenu()">
+                        <i class="fa-solid fa-palette"></i> Themes <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                    </button>
+                    <div class="theme-menu" id="theme-menu">
+                        <button class="theme-opt" onclick="setTheme('dark')"><i class="fa-solid fa-moon" style="color: #38bdf8;"></i> Cyber Dark</button>
+                        <button class="theme-opt" onclick="setTheme('aurora')"><i class="fa-solid fa-wand-magic-sparkles" style="color: #c084fc;"></i> Aurora Mode</button>
+                        <button class="theme-opt" onclick="setTheme('forest')"><i class="fa-solid fa-tree" style="color: #34d399;"></i> Green Forest</button>
+                        <button class="theme-opt" onclick="setTheme('black')"><i class="fa-solid fa-circle" style="color: #ffffff;"></i> Pitch Black</button>
+                        <button class="theme-opt" onclick="setTheme('white')"><i class="fa-solid fa-sun" style="color: #0284c7;"></i> Clean White</button>
+                        <button class="theme-opt" onclick="setTheme('crimson')"><i class="fa-solid fa-fire" style="color: #ef4444;"></i> Crimson Blood</button>
+                        <button class="theme-opt" onclick="setTheme('cyberpunk')"><i class="fa-solid fa-bolt" style="color: #ec4899;"></i> Cyberpunk</button>
+                        <button class="theme-opt" onclick="setTheme('ocean')"><i class="fa-solid fa-water" style="color: #0284c7;"></i> Deep Ocean</button>
+                    </div>
+                </li>
+
+                <li><a href="#discord" class="btn-primary" style="padding: 8px 20px; font-size: 0.88rem;"><i class="fa-brands fa-discord"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <div class="avatar-wrapper">
+                <img src="logo.png" alt="DrBiscuit Avatar" class="avatar-img logo-img-target">
+                <div class="online-badge" title="Online & Combat Ready"></div>
+            </div>
+
+            <div class="ign-banner">
+                <i class="fa-solid fa-user-ninja"></i> Minecraft IGN: <strong>drbiscuitt</strong>
+            </div>
+
+            <h1>Dominating All Gamemodes.<br><span class="bw-text">Unmatched</span> <span class="blue-text">Minecraft PvP Mastery.</span></h1>
+
+            <p>Welcome! I'm <strong>DrBiscuit</strong> — an elite Minecraft PvPer and Grandmaster across all competitive game modes. From BedWars bed-clutches to Crystal PvP, Sword/Shield duels, Speed UHC, and SMP warfare, I dominate every battleground with zero errors and absolute precision.</p>
+
+            <div class="hero-buttons">
+                <a href="#discord" class="btn-primary"><i class="fa-brands fa-discord"></i> Challenge / Contact</a>
+                <a href="#mastery" class="btn-secondary"><i class="fa-solid fa-trophy"></i> Explore Gamemodes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE STATS OVERVIEW -->
+    <section style="padding-top: 0;">
+        <div class="stats-grid">
+            <div class="glass-card stat-card">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">% Gamemode Mastery</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-number" data-target="22">0</div>
+                <div class="stat-label">Peak Butterfly CPS</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Ms Reaction Time</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">% Clutch Success</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAMEMODE MASTERY SHOWCASE -->
+    <section id="mastery">
+        <div class="section-title">
+            <h2>Gamemode Dominance</h2>
+            <p>Proven combat prowess and strategy across every competitive Minecraft mode</p>
+        </div>
+
+        <div class="gamemode-grid">
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-bed gamemode-icon"></i>
+                    <span class="mastery-tag">GOOD</span>
+                </div>
+                <h3>BedWars & SkyWars</h3>
+                <p>Speed bridging (Godbridge/Breezily), bed defense piercing, void clutch fireballs, and aggressive early-game rushing.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 100%;"></div></div>
+            </div>
+
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-gem gamemode-icon"></i>
+                    <span class="mastery-tag">GRANDMASTER</span>
+                </div>
+                <h3>Crystal & Netherite PvP</h3>
+                <p>Lightning-fast anchor placement, obsidian placement, ender crystal detonation timing, and gap tracking in 1.16+ meta.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 98%;"></div></div>
+            </div>
+
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-shield-halved gamemode-icon"></i>
+                    <span class="mastery-tag">EXPERT</span>
+                </div>
+                <h3>Nodebuff / Sword & Shield</h3>
+                <p>1.8.9 Pot PvP potion rationing, W-tap / S-tap combo tracking, blockhitting, and shield break axe swapping in modern combat.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 99%;"></div></div>
+            </div>
+
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-heart-pulse gamemode-icon"></i>
+                    <span class="mastery-tag">MASTER</span>
+                </div>
+                <h3>SMP Warfare & UHC</h3>
+                <p>Survival multiplayer politics, base raiding, terrain advantage fighting, water bucket clutches, and UHC speed crafting.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 100%;"></div></div>
+            </div>
+
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-bow-arrow gamemode-icon"></i>
+                    <span class="mastery-tag">SNIPER</span>
+                </div>
+                <h3>Bridge & Practice Duels</h3>
+                <p>Precise arrow prediction shots, hi-speed block clutching, bypass movement, and flawless knockback control.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 97%;"></div></div>
+            </div>
+
+            <div class="glass-card">
+                <div class="gamemode-header">
+                    <i class="fa-solid fa-compass gamemode-icon"></i>
+                    <span class="mastery-tag">CHAMPION</span>
+                </div>
+                <h3>Parkour & Movement</h3>
+                <p>4.5 block jumps, neo jumps, momentum preservation, strafe chaining, and flawless ladder/vines clutching under pressure.</p>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 100%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLAYABLE REFLEX TESTER -->
+    <section id="cps-test">
+        <div class="section-title">
+            <h2>Interactive Reflex Tester</h2>
+            <p>Test your click speed (CPS) against DrBiscuit's benchmark</p>
+        </div>
+
+        <div class="cps-tester-box">
+            <div class="click-area" id="click-target" onclick="registerClick()">
+                <i class="fa-solid fa-hand-pointer" style="font-size: 2.5rem; color: var(--accent-neon); margin-bottom: 12px;"></i>
+                <h3 id="click-title">CLICK HERE TO START TEST</h3>
+                <p id="click-sub" style="color: var(--text-muted); font-size: 0.88rem; margin-top: 5px;">5 Second Rapid Click Challenge</p>
+            </div>
+
+            <div class="cps-stats">
+                <div class="cps-metric">
+                    <span>Your Live CPS</span>
+                    <span class="cps-metric-val" id="user-cps">0.0</span>
+                </div>
+                <div class="cps-metric">
+                    <span>DrBiscuit Benchmark</span>
+                    <span class="cps-metric-val" style="color: var(--emerald);">18.5 CPS</span>
+                </div>
+                <div class="cps-metric">
+                    <span>Timer Remaining</span>
+                    <span class="cps-metric-val" id="timer-val">5.0s</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="section-title">
+            <h2>About DrBiscuit</h2>
+            <p>Relentless practice meets competitive gaming instinct</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="glass-card about-box">
+                <h3><i class="fa-solid fa-gamepad"></i> The Competitive Gaming Instinct</h3>
+                <p>
+                    I am <strong>DrBiscuit</strong>, a passionate Minecraft PvP veteran who has mastered every version of Minecraft combat — from 1.8.9 high-CPS combat to 1.16+ Crystal and Shield metas. My gameplay relies on sharp reaction speed and tactical positioning.
+                </p>
+            </div>
+
+            <div class="glass-card about-box">
+                <h3><i class="fa-solid fa-users"></i> Community & Content Presence</h3>
+                <p>
+                    Beyond individual play, I engage with thousands of gamers across YouTube, Facebook, Twitch, and Discord. Whether streaming high-stakes matches or organizing SMP events, I represent top-tier gaming excellence under the handle <strong>drbiscuitt</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCORD DIRECT CONTACT WIDGET -->
+    <section id="discord">
+        <div class="discord-widget">
+            <div>
+                <h3 style="font-size: 1.4rem; font-family: var(--font-heading);"><i class="fa-brands fa-discord" style="color:#5865F2;"></i> Direct Discord Connection</h3>
+                <p style="color: var(--text-muted); margin-top: 2px;">Username: <strong style="color: var(--text-main);">drbiscuitt</strong></p>
+            </div>
+            <button class="copy-btn" onclick="copyDiscord()"><i class="fa-solid fa-copy"></i> Copy Username</button>
+        </div>
+    </section>
+
+    <!-- OFFICIAL NETWORKS GRID -->
+    <section id="socials">
+        <div class="section-title">
+            <h2>Official Networks</h2>
+            <p>Connect with DrBiscuit across all verified handles</p>
+        </div>
+
+        <div class="socials-grid">
+            <a href="#" onclick="copyIGN(); return false;" class="glass-card social-box">
+                <i class="fa-solid fa-cube"></i>
+                <div class="social-info">
+                    <span>Minecraft IGN</span>
+                    <strong>drbiscuitt</strong>
+                </div>
+            </a>
+
+            <a href="https://youtube.com/@drbiscuitt" target="_blank" class="glass-card social-box">
+                <i class="fa-brands fa-youtube"></i>
+                <div class="social-info">
+                    <span>YouTube</span>
+                    <strong>@drbiscuitt</strong>
+                </div>
+            </a>
+
+            <a href="https://instagram.com/drbiscuitt" target="_blank" class="glass-card social-box">
+                <i class="fa-brands fa-instagram"></i>
+                <div class="social-info">
+                    <span>Instagram</span>
+                    <strong>@drbiscuitt</strong>
+                </div>
+            </a>
+
+            <a href="https://facebook.com/drbiscuitt" target="_blank" class="glass-card social-box">
+                <i class="fa-brands fa-facebook"></i>
+                <div class="social-info">
+                    <span>Facebook</span>
+                    <strong>drbiscuitt</strong>
+                </div>
+            </a>
+
+            <a href="https://twitch.tv/drbiscuittt" target="_blank" class="glass-card social-box">
+                <i class="fa-brands fa-twitch"></i>
+                <div class="social-info">
+                    <span>Twitch</span>
+                    <strong>drbiscuittt</strong>
+                </div>
+            </a>
+
+            <a href="#discord" class="glass-card social-box">
+                <i class="fa-brands fa-discord"></i>
+                <div class="social-info">
+                    <span>Discord</span>
+                    <strong>drbiscuitt</strong>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast">Action completed successfully!</div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <strong>DrBiscuit</strong>. All rights reserved. 100% bug-free perfection across all modes.</p>
+    </footer>
+
+    <!-- JAVASCRIPT ENGINE -->
+    <script>
+        // 1. DYNAMIC MULTI-THEME ENGINE
+        function toggleThemeMenu() {
+            const menu = document.getElementById('theme-menu');
+            menu.classList.toggle('active');
+        }
+
+        function setTheme(themeName) {
+            document.documentElement.setAttribute('data-theme', themeName);
+            document.getElementById('theme-menu').classList.remove('active');
+            showToast(`Theme switched to ${themeName.toUpperCase()} Mode!`);
+        }
+
+        window.addEventListener('click', (e) => {
+            if (!e.target.closest('.theme-switcher')) {
+                document.getElementById('theme-menu').classList.remove('active');
+            }
+        });
+
+        // 2. LIGHT CURSOR FOLLOW EFFECT
+        const cursorGlow = document.getElementById('cursor-glow');
+        document.addEventListener('mousemove', (e) => {
+            cursorGlow.style.left = e.clientX + 'px';
+            cursorGlow.style.top = e.clientY + 'px';
+        });
+
+        // 3. IMAGE ERROR FALLBACK SYSTEM
+        document.querySelectorAll('.logo-img-target').forEach(img => {
+            img.onerror = function() {
+                this.src = 'https://api.dicebear.com/7.x/bottts/svg?seed=DrBiscuit';
+            };
+        });
+
+        // 4. TOAST NOTIFICATION
+        function showToast(text) {
+            const toast = document.getElementById("toast");
+            toast.innerText = text;
+            toast.className = "show";
+            setTimeout(() => { toast.className = toast.className.replace("show", ""); }, 3000);
+        }
+
+        function copyDiscord() {
+            navigator.clipboard.writeText("drbiscuitt");
+            showToast("Discord username copied: drbiscuitt");
+        }
+
+        function copyIGN() {
+            navigator.clipboard.writeText("drbiscuitt");
+            showToast("Minecraft IGN copied: drbiscuitt");
+        }
+
+        // 5. ANIMATED STAT COUNTERS ON SCROLL
+        const counters = document.querySelectorAll('.stat-number');
+        let animated = false;
+
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY + window.innerHeight;
+            const statsGrid = document.querySelector('.stats-grid');
+            if (statsGrid && scrollPos > statsGrid.offsetTop && !animated) {
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    let count = 0;
+                    const speed = target / 30;
+
+                    const updateCount = () => {
+                        count += speed;
+                        if (count < target) {
+                            counter.innerText = Math.ceil(count) + '+';
+                            setTimeout(updateCount, 30);
+                        } else {
+                            counter.innerText = target + (target === 100 ? '%' : '+');
+                        }
+                    };
+                    updateCount();
+                });
+                animated = true;
+            }
+        });
+
+        // 6. PLAYABLE CPS TEST LOGIC
+        let clicks = 0;
+        let testActive = false;
+        let timer = 5.0;
+        let interval = null;
+
+        function registerClick() {
+            const title = document.getElementById('click-title');
+            const sub = document.getElementById('click-sub');
+            const cpsVal = document.getElementById('user-cps');
+            const timerVal = document.getElementById('timer-val');
+
+            if (!testActive && timer === 5.0) {
+                testActive = true;
+                clicks = 1;
+                title.innerText = "CLICK FAST!";
+                sub.innerText = "Test in progress...";
+
+                interval = setInterval(() => {
+                    timer -= 0.1;
+                    timerVal.innerText = timer.toFixed(1) + 's';
+                    cpsVal.innerText = (clicks / (5.0 - timer)).toFixed(1);
+
+                    if (timer <= 0) {
+                        clearInterval(interval);
+                        testActive = false;
+                        const finalCps = (clicks / 5.0).toFixed(1);
+                        cpsVal.innerText = finalCps;
+                        title.innerText = `FINISHED: ${finalCps} CPS`;
+                        sub.innerText = "Click to retry test";
+                        timer = 5.0;
+                        timerVal.innerText = '5.0s';
+                    }
+                }, 100);
+            } else if (testActive) {
+                clicks++;
+            } else if (!testActive && timer === 5.0) {
+                clicks = 0;
+                cpsVal.innerText = '0.0';
+                title.innerText = "CLICK HERE TO START TEST";
+                sub.innerText = "5 Second Rapid Click Challenge";
+            }
+        }
+    </script>
+</body>
+</html>
